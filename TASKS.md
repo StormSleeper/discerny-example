@@ -1,5 +1,5 @@
 # Tasks
-<!-- next-id: 32 -->
+<!-- next-id: 34 -->
 
 - [ ] T-0001 Close out CAPA-2026-014: eyes detaching on Fox hand puppet {type: task; people-involved: Meera Ilangovan; projects: PRJ-0001; tags: CAPA & Complaints, Product Safety; urgency: this week; priority: high; due-date: 2026-11-04; status: in progress; received-datetime: 2026-08-24 09:12}
   - origin: Email "CAPA-2026-014 – button eyes detaching (Fox)" from Meera Ilangovan (24 Aug)
@@ -14,12 +14,8 @@
   - [x] Change Fox and Badger to safety-lock eyes (ECN-0412)
   - [ ] Effectiveness check: tension-test 32 units from batch FX-2611
   - [ ] Close the CAPA in the log and tell Lena Brandt
-- [ ] T-0003 ISO 9001 recertification audit – opening meeting {type: meeting; people-involved: Martin Gale; projects: PRJ-0003; tags: Audit & Certification; urgency: later; priority: high; due-date: 2026-12-08; due-time: 09:30; received-datetime: 2026-09-02 14:20}
-  - origin: Email "Pennywhistle recertification audit – plan and dates" from Martin Gale (2 Sep)
-  - description: Three-day recertification audit, 8–10 Dec, covering Puppet Studio, Stageworks and Academy course development. Opening meeting 09:30 in the Loft meeting room; the MD and all heads of department are expected.
-  - link: [Audit plan (Northgate)](https://pennywhistle.sharepoint.example/sites/QA/Audits/2026-Recert/Audit-Plan.pdf)
-  - feed-key: mail|Pennywhistle recertification audit – plan and dates
-  - feed-key: cal|2026-12-08|pennywhistle recertification audit – plan and dates
+- [ ] T-0032 Prepare for ISO 9001 recertification audit – opening meeting {type: task; projects: PRJ-0003; urgency: later; priority: high; due-date: 2026-12-08; due-time: 09:30}
+  - origin: Sub-tasks of T-0003, the meeting "ISO 9001 recertification audit – opening meeting"
   - [x] Confirm dates with Oliver
   - [ ] Book the Loft meeting room for all three days
   - [ ] Name a guide for each area being audited
@@ -61,11 +57,8 @@
   - [x] Approve rev F
   - [ ] Train the goods-in team (Kwame plus two temps)
   - [ ] Load the new sampling plan into the Goods-In Inspection App
-- [ ] T-0013 Q3 2026 management review {type: meeting; people-involved: Oliver Pemberton, Lena Brandt; projects: PRJ-0003; tags: Audit & Certification; urgency: soon; priority: high; due-date: 2026-11-12; due-time: 10:00; received-datetime: 2026-10-15 09:00}
-  - origin: Email "Management review – Q3 2026" from Oliver Pemberton (15 Oct)
-  - description: The auditors will ask for these minutes. Inputs: complaints, CAPA ageing, supplier performance, internal audit results and quality objectives.
-  - feed-key: mail|Management review – Q3 2026
-  - feed-key: cal|2026-11-12|management review – q3 2026
+- [ ] T-0033 Prepare for Q3 2026 management review {type: task; projects: PRJ-0003; urgency: soon; priority: high; due-date: 2026-11-12; due-time: 10:00}
+  - origin: Sub-tasks of T-0013, the meeting "Q3 2026 management review"
   - [ ] Compile the KPI pack (complaints, CAPA ageing, supplier OTIF and PPM, audit findings)
   - [ ] Circulate the pack by Mon 9 Nov
 - [ ] T-0014 Set up a QA review gate for Academy course materials {type: process; people-involved: Marguerite Duval; tags: Training & Academy, Document Control; urgency: later; priority: medium; received-datetime: 2026-10-16 11:30}
@@ -82,24 +75,11 @@
   - origin: Email "Change notification – dyehouse relocation" from Desmond Achebe (22 Oct)
   - description: Feltcraft moves dyeing from Bradford to a new site in Leicester from 23 Nov. Under QP-07 a site change means requalifying the approved colour standards.
   - feed-key: mail|Change notification – dyehouse relocation
-- [ ] T-0018 1:1 with Oliver {type: meeting; people-involved: Oliver Pemberton; tags: Admin; urgency: this week; priority: medium; due-date: 2026-11-03; due-time: 16:00; received-datetime: 2026-10-23 08:30}
-  - origin: Calendar invite "Imogen / Oliver 1:1" from Oliver Pemberton (23 Oct)
-  - feed-key: mail|Imogen / Oliver 1:1
-  - feed-key: cal|2026-11-03|imogen / oliver 1:1
-  - comment: {author: user}
-    Make the case for a second goods-in inspector.
-    Ask about budget for external toy-safety training for the Studio team.
 - [ ] T-0019 Read Brightmark EN 71 test report for Fable Range wave 1 {type: document; people-involved: Helena Sørensen; projects: PRJ-0001; tags: Product Safety; urgency: this week; priority: high; due-date: 2026-11-03; received-datetime: 2026-10-23 17:20}
   - origin: Email "Fable Range wave 1 – EN 71-1/-2/-3 results" from Helena Sørensen (23 Oct)
   - description: 9 of 11 SKUs pass. Owl (ear tufts) and Dragon (felt spines) failed the EN 71-1 small-parts check after tension testing. A QA view on redesign versus retest is needed before the go/no-go review.
   - link: [Test report BTL-26-4471](https://pennywhistle.sharepoint.example/sites/QA/Fable/BTL-26-4471.pdf)
   - feed-key: mail|Fable Range wave 1 – EN 71-1/-2/-3 results
-- [ ] T-0020 Fable Range go/no-go review {type: meeting; people-involved: Hattie Lindqvist, Saoirse Gallagher; projects: PRJ-0001; tags: Product Safety; urgency: soon; priority: high; due-date: 2026-11-11; due-time: 14:00; dependencies: T-0019; received-datetime: 2026-10-26 09:10}
-  - origin: Email "Fable Range 2027 – go/no-go" from Hattie Lindqvist (26 Oct)
-  - description: Decide whether wave 1 launches with 9 SKUs or waits for Owl and Dragon. QA's position on the test report is needed beforehand.
-  - feed-key: mail|Fable Range 2027 – go/no-go
-  - feed-key: calid|AAMkAGI-fable-gonogo-1021
-  - feed-key: cal|2026-11-11|fable range 2027 – go/no-go
 - [ ] T-0021 Review draft "Safe use of portable stages" chapter for the Academy {type: document; people-involved: Nell Ashdown; projects: PRJ-0002; tags: Training & Academy, Product Safety; urgency: soon; priority: medium; due-date: 2026-11-13; received-datetime: 2026-10-26 10:20}
   - origin: Email "Draft: Safe use of portable stages (course workbook ch. 4)" from Nell Ashdown (26 Oct)
   - description: Chapter for the Puppet Theatre Production course, reused in the Mk4 user pack. Check that load ratings, set-up sequence and leg-clamp torque match DVR-MK4-002.
@@ -134,8 +114,3 @@
   - [ ] Torque drivers and tension gauges (Puppet Studio)
   - [ ] Stage load test rig – see T-0009
   - [ ] Tape measures and calipers (Stageworks)
-- [ ] T-0031 Weekly QA sync {type: meeting; people-involved: Meera Ilangovan; tags: Admin; urgency: this week; priority: low; due-date: 2026-11-05; due-time: 09:00; received-datetime: 2026-10-30 08:30}
-  - origin: Email "Weekly QA sync" from Meera Ilangovan (30 Oct)
-  - description: Standing Thursday check-in with the QA managers: open CAPAs, supplier issues, audit prep.
-  - feed-key: mail|Weekly QA sync
-  - feed-key: cal|2026-11-05|weekly qa sync

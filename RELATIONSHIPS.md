@@ -1,6 +1,6 @@
 # Relationships
 <!-- One line per Relationship, stored once (shown on both):
-     `- A ~ B {kind: related}` (symmetric) or `- A -> B {kind: <kind>}` (concerns, owns, uses).
+     `- A ~ B {kind: related}` (symmetric) or `- A -> B {kind: <kind>}` (concerns, owns, uses, prepares).
      Validate: both IDs exist, no duplicates, nothing related to itself.
      `dependencies` on Items are separate. -->
 
@@ -23,3 +23,6 @@
 - PRJ-0001 -> SYS-0002 {kind: uses}
 - PRJ-0002 -> SYS-0005 {kind: uses}
 - PRJ-0003 -> SYS-0001 {kind: uses}
+- EV-0004 ~ T-0019 {kind: related}
+- T-0032 -> EV-0001 {kind: prepares}
+- T-0033 -> EV-0002 {kind: prepares}

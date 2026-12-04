@@ -65,9 +65,7 @@
 ## outlook-calendar
 - lookahead-duration: P14D
 - exclude-subject:
-  - (?i)^focus time
   - (?i)fellowship
-- surface-only-if-tracked: true
 - prep-signals: (?i)review|go/no-go|audit|FAI|1:1
 - invite-check-cap: 6
 - transcripts: off

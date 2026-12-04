@@ -14,7 +14,8 @@ The Example for [Discerny](https://github.com/StormSleeper/discerny-app), a task
 
 A data folder in the format the app expects, in the middle of a busy few weeks:
 
-- **Items**: 21 open in `TASKS.md`, 4 waiting in the Inbox (`INBOX.md`) and 4 done (`DONE.md`): tasks, meetings, FYIs and things Imogen is waiting for, with due dates, projects, dependencies and sub-tasks.
+- **Items**: 18 open in `TASKS.md`, 3 waiting in the Inbox (`INBOX.md`) and 3 done (`DONE.md`): tasks, FYIs and things Imogen is waiting for, with due dates, projects, dependencies and sub-tasks.
+- **Calendar**: 10 events in `CALENDAR.md`, one of them a new meeting waiting in the Inbox, and one from longer ago in `CALENDAR-ARCHIVE.md`: meetings, some with a task that prepares for them, a focus block and a personal event.
 - **Records**: 22 people in `PEOPLE.md`, 3 projects in `PROJECTS.md` and 5 systems in `SYSTEMS.md`, with the relationships between them in `RELATIONSHIPS.md`.
 - **The rest of a lived-in folder**: four Agent requests waiting in `ASK-AGENT.md`, a draft message in `drafts/`, feed-skill settings in `FEEDS.md`, the settings you can change by hand in `SETTINGS.toml`, and a log of Imogen's dealings with people in `INTERACTIONS.md`, inferred from her Items when the folder was upgraded.
 
