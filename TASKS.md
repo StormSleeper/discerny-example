@@ -14,7 +14,7 @@
   - [x] Change Fox and Badger to safety-lock eyes (ECN-0412)
   - [ ] Effectiveness check: tension-test 32 units from batch FX-2611
   - [ ] Close the CAPA in the log and tell Lena Brandt
-- [ ] T-0032 Prepare for ISO 9001 recertification audit – opening meeting {type: task; projects: PRJ-0003; urgency: later; priority: high; due-date: 2026-12-08; due-time: 09:30}
+- [ ] T-0032 Prepare for ISO 9001 recertification audit – opening meeting {type: task; projects: PRJ-0003; urgency: later; priority: high; due-date: 2026-12-08; due-time: 09:30; prep-estimate-duration: PT4H; prep-booked-duration: PT2H}
   - origin: Sub-tasks of T-0003, the meeting "ISO 9001 recertification audit – opening meeting"
   - [x] Confirm dates with Oliver
   - [ ] Book the Loft meeting room for all three days

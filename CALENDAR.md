@@ -19,7 +19,7 @@
   - feed-key: cal|2026-11-12|management review – q3 2026
   - comment: {added-datetime: 2026-11-02 09:00; author: agent}
     Was T-0013.
-- EV-0003 1:1 with Oliver {kind: meeting; start-datetime: 2026-11-03 16:00; status: scheduled; people-involved: Oliver Pemberton}
+- EV-0003 1:1 with Oliver {kind: meeting; start-datetime: 2026-11-03 16:00; status: scheduled; people-involved: Oliver Pemberton; organiser-email: oliver.pemberton@pennywhistle.example}
   - origin: Calendar invite "Imogen / Oliver 1:1" from Oliver Pemberton (23 Oct)
   - feed-key: mail|Imogen / Oliver 1:1
   - feed-key: cal|2026-11-03|imogen / oliver 1:1
@@ -50,19 +50,19 @@
   - feed-key: cal|2026-11-10|mk4 fai – tue 10 nov
   - comment: {added-datetime: 2026-11-02 09:00; author: agent}
     Was T-0029.
-- EV-0008 Owl and Dragon retest – call with Brightmark {kind: meeting; start-datetime: 2026-11-04 11:00; end-datetime: 2026-11-04 11:30; status: scheduled; response: not responded; people-involved: Helena Sørensen; projects: PRJ-0001; acknowledged: no; feed: outlook-calendar}
+- EV-0008 Owl and Dragon retest – call with Brightmark {kind: meeting; start-datetime: 2026-11-04 11:00; end-datetime: 2026-11-04 11:30; status: scheduled; response: not responded; people-involved: Helena Sørensen; organiser-email: helena.sorensen@brightmark.example; projects: PRJ-0001; acknowledged: no; feed: outlook-calendar}
   - origin: Calendar invite "Owl and Dragon retest – call with Brightmark" from Helena Sørensen (29 Oct)
   - feed-key: calid|AAMkAGI-brightmark-retest-1104
   - feed-key: cal|2026-11-04|owl and dragon retest – call with brightmark
-- EV-0009 Company update {kind: meeting; start-datetime: 2026-11-05 12:00; end-datetime: 2026-11-05 13:00; status: scheduled; response: accepted; show-as: free; people-involved: Oliver Pemberton; feed: outlook-calendar}
+- EV-0009 Company update {kind: meeting; start-datetime: 2026-11-05 12:00; end-datetime: 2026-11-05 13:00; status: scheduled; response: accepted; show-as: free; people-involved: Oliver Pemberton; organiser-email: oliver.pemberton@pennywhistle.example; feed: outlook-calendar}
   - origin: Calendar invite "Company update" from Oliver Pemberton (26 Oct)
   - feed-key: calid|AAMkAGI-company-update-1105
   - feed-key: cal|2026-11-05|company update
-- EV-0010 Focus time {kind: focus; start-datetime: 2026-11-04 14:00; end-datetime: 2026-11-04 16:00; status: scheduled; feed: outlook-calendar}
+- EV-0010 PREP T-0032 {kind: focus; start-datetime: 2026-11-04 14:00; end-datetime: 2026-11-04 16:00; status: scheduled; organiser-email: imogen.hartley@pennywhistle.example; feed: outlook-calendar}
   - origin: Calendar
   - feed-key: calid|AAMkAGI-focus-1104
-  - feed-key: cal|2026-11-04|focus time
-- EV-0011 Dentist {kind: personal; start-datetime: 2026-11-06 08:30; end-datetime: 2026-11-06 09:15; status: scheduled; feed: outlook-calendar}
+  - feed-key: cal|2026-11-04|prep t-0032
+- EV-0011 Dentist {kind: personal; start-datetime: 2026-11-06 08:30; end-datetime: 2026-11-06 09:15; status: scheduled; organiser-email: imogen.hartley@pennywhistle.example; feed: outlook-calendar}
   - origin: Calendar
   - feed-key: calid|AAMkAGI-dentist-1106
   - feed-key: cal|2026-11-06|dentist
