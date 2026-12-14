@@ -10,13 +10,14 @@ The Example for [Discerny](https://github.com/StormSleeper/discerny-app), a task
 
 ## What's in it
 
-**As of:** Monday 2 November 2026. Everything is dated as if that day were today; see [Moving the dates on](#moving-the-dates-on).
+**As of:** Monday 14 December 2026. Everything is dated as if that day were today; see [Moving the dates on](#moving-the-dates-on).
 
 A data folder in the format the app expects, in the middle of a busy few weeks:
 
-- **Items**: 21 open in `TASKS.md`, 4 waiting in the Inbox (`INBOX.md`) and 4 done (`DONE.md`): tasks, meetings, FYIs and things Imogen is waiting for, with due dates, projects, dependencies and sub-tasks.
+- **Items**: 18 open in `TASKS.md`, 3 waiting in the Inbox (`INBOX.md`) and 3 done (`DONE.md`): tasks, FYIs and things Imogen is waiting for, with due dates, projects, dependencies and sub-tasks.
+- **Calendar**: 10 events in `CALENDAR.md`, one of them a new meeting waiting in the Inbox, and one from longer ago in `CALENDAR-ARCHIVE.md`: meetings, some with a task that prepares for them, a focus block titled `PREP T-0032` that books two of the four hours that task needs, and a personal event.
 - **Records**: 22 people in `PEOPLE.md`, 3 projects in `PROJECTS.md` and 5 systems in `SYSTEMS.md`, with the relationships between them in `RELATIONSHIPS.md`.
-- **The rest of a lived-in folder**: four Agent requests waiting in `ASK-AGENT.md`, a draft message in `drafts/`, source-skill settings in `SOURCES.md`, the settings you can change by hand in `SETTINGS.toml`, and a log of Imogen's dealings with people in `INTERACTIONS.md`, inferred from her Items when the folder was upgraded.
+- **The rest of a lived-in folder**: four Agent requests waiting in `ASK-AGENT.md`, a draft message in `drafts/`, feed-skill settings in `FEEDS.md`, the settings you can change by hand in `SETTINGS.toml`, and a log of Imogen's dealings with people in `INTERACTIONS.md`, inferred from her Items when the folder was upgraded.
 
 The app's README explains each file.
 
